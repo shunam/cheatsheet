@@ -1,5 +1,5 @@
 # Create new project
-`rails new upsize -d postgresql --css tailwind --javascript esbuild`
+`rails new project_name -d postgresql --css tailwind --javascript esbuild`
 
 # Tailadmin
 1. download from https://tailadmin.com/download
